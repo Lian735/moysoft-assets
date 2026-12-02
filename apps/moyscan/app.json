@@ -13,13 +13,22 @@
   "logo" : "logo.png",
   "moysoftOriginal" : true,
   "name" : "MoyScan",
-  "platform" : "iOS",
+  "platform" : "iOS, iPadOS",
+  "platforms" : [
+    "iOS",
+    "iPadOS"
+  ],
   "previews" : [
     "SimpleScanning.png",
     "GoodManagement.png",
     "SimpleEditor.png",
     "ManyColorSchemes.png"
   ],
+  "previewsByPlatform" : {
+    "iPadOS" : [
+
+    ]
+  },
   "release" : "v1.0",
   "sortOrder" : 7,
   "storeUrl" : "",
