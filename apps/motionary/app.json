@@ -1,7 +1,7 @@
 {
   "bannerpath" : "product_page_header.png",
   "category" : "Creativity",
-  "description" : "Motionary is a video editor for iPhone that brings multitrack editing, precise animation, and music-driven cuts into one timeline.",
+  "description" : "Motionary is an video editor that brings multitrack editing, precise keyframe animation, and music-driven cuts into one timeline.",
   "downloads" : [
 
   ],
@@ -19,19 +19,29 @@
   "logo" : "Pasted 2026-11-22 at 2.36.53 AM.png",
   "moysoftOriginal" : true,
   "name" : "Motionary",
-  "platform" : "iOS",
+  "platform" : "iOS, iPadOS",
+  "platforms" : [
+    "iOS",
+    "iPadOS"
+  ],
   "previews" : [
     "Multi-Layer_Editing.png",
     "Add_Haptics_to_Your_Edits.png",
     "Browse_Effects.png",
     "Keyframes_&_Curves.png"
   ],
+  "previewsByPlatform" : {
+    "iPadOS" : [
+      "Multi-Layer_Editing_iPad.png",
+      "Keyframes_&_Curves_iPad.png"
+    ]
+  },
   "repo" : "",
   "socials" : [
 
   ],
   "sortOrder" : 1,
-  "subtitle" : "All-in-One Video Editor",
+  "subtitle" : "All-in-One Video Editor for iPhone and iPad",
   "tutorialVideos" : [
 
   ],
