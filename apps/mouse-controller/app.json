@@ -1,4 +1,5 @@
 {
+  "bannerpath" : "banner-2.png",
   "category" : "Utility",
   "description" : "Small utility that lets you control your Mac with your game controller.",
   "downloads" : [

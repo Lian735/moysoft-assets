@@ -1,4 +1,5 @@
 {
+  "bannerpath" : "banner-2.png",
   "category" : "Utility",
   "description" : "ByeTime is a lightweight menu bar utility that lets you schedule your Mac to sleep after a set duration or at a specific time. Choose from quick presets or fine‑tune hours and minutes.",
   "downloads" : [

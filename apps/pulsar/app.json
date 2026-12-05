@@ -1,4 +1,5 @@
 {
+  "bannerpath" : "banner-2.png",
   "category" : "Utility",
   "description" : "Pulsar detects beats in your audio, lets you refine them on a waveform, and syncs markers to After Effects.",
   "featured" : false,
